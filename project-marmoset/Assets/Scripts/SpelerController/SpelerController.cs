@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -63,6 +64,21 @@ public class SpelerController : MonoBehaviour
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        if (MovementToggle)
+        {
+            if (FreeMovementToggle)
+            {
+                rb.gravityScale = 0f;
+                boxCollider.excludeLayers = LayerMask.GetMask("Player");
+            }
+            else
+            {
+                rb.gravityScale = 2f;
+            }
+        }
+
+        DontDestroyOnLoad(this.gameObject);
     }
 
     public void OnMove(InputValue value)

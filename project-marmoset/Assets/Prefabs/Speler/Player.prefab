@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 6198893205550031701}
   - component: {fileID: 1575889725377648345}
   - component: {fileID: -1208857292281738800}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -183,10 +183,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpelerController
   MovementToggle: 1
-  FreeMovementToggle: 0
-  JumpToggle: 1
-  CrouchToggle: 1
-  InteractToggle: 0
+  FreeMovementToggle: 1
+  JumpToggle: 0
+  CrouchToggle: 0
+  InteractToggle: 1
   moveSpeed: 5.5
   jumpForce: 10
   coyoteTime: 0.1
@@ -239,7 +239,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8842643443132833784}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
