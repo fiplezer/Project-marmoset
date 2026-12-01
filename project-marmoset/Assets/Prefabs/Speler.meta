@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:project-marmoset/Assets/Prefabs/Speler.meta
 guid: 7ff731ee7283edc46bedf73710a39eea
+========
+guid: c7f455c4de4230e4ba4d9f88ecb26f5c
+>>>>>>>> origin/01-platformer:project-marmoset/Assets/Art.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
