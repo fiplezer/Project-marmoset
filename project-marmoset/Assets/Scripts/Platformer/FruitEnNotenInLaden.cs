@@ -7,7 +7,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
     public GameObject[] FruitsAndNuts;
     public GameObject[] RareFruitsAndNuts;
 
-    private int rareChance = 10;
+    private int rareChance = 1;
     private int chance;
     private bool timerSpawn = false;
     private float zwaartekracht;
@@ -22,7 +22,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
     // logica voor het laten vallen van het fruit op een willekeurige plek en een willekeurige soort uit de lijst.
     void SpawnRandomFruits()
     {
-        chance = (Random.Range(0, 11));
+        chance = (Random.Range(0, 2));
         zwaartekracht = Random.Range(0.3f, 1f);
         timerSpawn = true;
         if (chance != rareChance)
