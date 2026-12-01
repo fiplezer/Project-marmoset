@@ -53,13 +53,6 @@ public class SpelerController : MonoBehaviour
     private float coyoteCounter;
     private float jumpBufferCounter;
 
-    [Header("InputActions")]
-    private InputAction moveInput;
-    private InputAction freeMoveInput;
-    private InputAction jumpInput;
-    private InputAction crouchInput;
-    private InputAction interactInput;
-
     [Header("Coroutine")]
     private Coroutine unCrouch;
 
@@ -67,12 +60,6 @@ public class SpelerController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         boxCollider = GetComponent<BoxCollider2D>();
-
-        moveInput = InputSystem.actions.FindAction("Move");
-        freeMoveInput = InputSystem.actions.FindAction("FreeMove");
-        jumpInput = InputSystem.actions.FindAction("Jump");
-        crouchInput = InputSystem.actions.FindAction("Crouch");
-        interactInput = InputSystem.actions.FindAction("Interact");
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
