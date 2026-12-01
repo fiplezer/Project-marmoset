@@ -7,7 +7,7 @@ public class ObjectHit : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            other.transform.position += new Vector3(-0.5f, 0f, 0f);
+            other.transform.position += new Vector3(-1f, 0f, 0f);
             this.GetComponent<Collider2D>().enabled = false;
             StartCoroutine(DestroyTimer());
         }
