@@ -3,13 +3,11 @@ using UnityEngine;
 public class KaartKeuze : MonoBehaviour
 {
     public GameObject[] Kaarten;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        //get player hand, fill hand with random cards, let player pick a card, add said card to pool
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (Kaarten.Length >= SpelerManager.Instance.currentPlayers)
