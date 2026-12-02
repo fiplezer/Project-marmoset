@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Project-marmoset.slnx"
+    "dotnet.defaultSolution": "project-marmoset.slnx"
 }
