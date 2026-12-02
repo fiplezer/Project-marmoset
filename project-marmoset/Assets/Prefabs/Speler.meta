@@ -1,9 +1,9 @@
 fileFormatVersion: 2
-<<<<<<<< HEAD:Project-marmoset/Assets/Scripts/Slide minigame.meta
-guid: 0d38443873868ff4cac7f164f0e6e819
-========
+<<<<<<<< HEAD:project-marmoset/Assets/Prefabs/Speler.meta
 guid: 7ff731ee7283edc46bedf73710a39eea
->>>>>>>> 12/speler-controller:project-marmoset/Assets/Prefabs/Speler.meta
+========
+guid: c7f455c4de4230e4ba4d9f88ecb26f5c
+>>>>>>>> origin/01-platformer:project-marmoset/Assets/Art.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
