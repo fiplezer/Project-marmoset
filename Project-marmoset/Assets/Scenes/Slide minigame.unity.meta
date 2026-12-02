@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Project-marmoset/Assets/Scenes/Slide minigame.unity.meta
 guid: 3a72d2f685294004e958955e2c5a9e7f
+========
+guid: 453b9d734e756b54e9b10b54cbcbddd8
+>>>>>>>> 12/speler-controller:project-marmoset/Assets/Scenes/SpelerController.unity.meta
 DefaultImporter:
   externalObjects: {}
   userData: 
