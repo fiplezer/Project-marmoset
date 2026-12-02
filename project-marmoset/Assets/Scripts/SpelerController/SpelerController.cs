@@ -144,7 +144,8 @@ public class SpelerController : MonoBehaviour
 
     public void OnCrouch(InputValue value)
     {
-        if (CrouchToggle) 
+        isGrounded = Physics2D.OverlapBox(groundCheck.position, groundCheckSize, 0f, groundLayer);
+        if (CrouchToggle && isGrounded) 
         {
             if (value.Get<float>() >= 0.5f)
             {
