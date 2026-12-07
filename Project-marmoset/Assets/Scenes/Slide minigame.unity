@@ -171,7 +171,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.08366108, y: 0.460137}
+  m_Offset: {x: 0.08366108, y: -3.6572375}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -181,7 +181,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3934555, y: 1.920274}
+  m_Size: {x: 0.3934555, y: 10.155023}
   m_EdgeRadius: 0
 --- !u!4 &12700274
 Transform:
@@ -380,6 +380,57 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &445892592
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 445892594}
+  - component: {fileID: 445892593}
+  m_Layer: 0
+  m_Name: SpawnerP4
+  m_TagString: Untagged
+  m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &445892593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 445892592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84897b3684b1e454c980e018d56d2807, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
+  stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
+  beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  stoneHeight: -4.3
+  beeHeight: -3.5
+  spawnDistance: 12
+  minSpawnInterval: 3
+  maxSpawnInterval: 5
+--- !u!4 &445892594
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 445892592}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.93, y: -3.64, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &542662256
 GameObject:
   m_ObjectHideFlags: 0
@@ -391,9 +442,9 @@ GameObject:
   - component: {fileID: 542662257}
   - component: {fileID: 542662258}
   m_Layer: 0
-  m_Name: Spawner
+  m_Name: SpawnerP1
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -406,7 +457,7 @@ Transform:
   m_GameObject: {fileID: 542662256}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.05, y: 4.05, z: 0}
+  m_LocalPosition: {x: 10.93, y: 3.91, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -426,10 +477,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
   stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
   beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
-  spawnRate: 2
-  stoneHeight: -3
-  beeHeight: 2
+  stoneHeight: 3.5
+  beeHeight: 4.2
   spawnDistance: 12
+  minSpawnInterval: 3
+  maxSpawnInterval: 5
 --- !u!1 &700258102
 GameObject:
   m_ObjectHideFlags: 0
@@ -940,6 +992,108 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 41.625595, y: 2.5}
   m_EdgeRadius: 0
+--- !u!1 &1361353472
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1361353474}
+  - component: {fileID: 1361353473}
+  m_Layer: 0
+  m_Name: SpawnerP3
+  m_TagString: Untagged
+  m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1361353473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1361353472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84897b3684b1e454c980e018d56d2807, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
+  stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
+  beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  stoneHeight: -1.81
+  beeHeight: -1
+  spawnDistance: 12
+  minSpawnInterval: 3
+  maxSpawnInterval: 5
+--- !u!4 &1361353474
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1361353472}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.93, y: -1.07, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1388478218
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1388478220}
+  - component: {fileID: 1388478219}
+  m_Layer: 0
+  m_Name: SpawnerP2
+  m_TagString: Untagged
+  m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1388478219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388478218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84897b3684b1e454c980e018d56d2807, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
+  stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
+  beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  stoneHeight: 0.9
+  beeHeight: 1.75
+  spawnDistance: 12
+  minSpawnInterval: 3
+  maxSpawnInterval: 5
+--- !u!4 &1388478220
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388478218}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.93, y: 1.58, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1516008119
 GameObject:
   m_ObjectHideFlags: 0
@@ -1285,6 +1439,9 @@ SceneRoots:
   - {fileID: 1653076395}
   - {fileID: 1942283118}
   - {fileID: 542662257}
+  - {fileID: 1388478220}
+  - {fileID: 1361353474}
+  - {fileID: 445892594}
   - {fileID: 228885535}
   - {fileID: 1783845755}
   - {fileID: 882867665}

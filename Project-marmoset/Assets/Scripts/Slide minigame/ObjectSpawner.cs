@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class ObjectSpawner : MonoBehaviour
@@ -6,43 +5,61 @@ public class ObjectSpawner : MonoBehaviour
     public GameObject stonePrefab;
     public GameObject beePrefab;
 
-    public float spawnRate = 2f;
+    public float stoneHeight = 1f;
+    public float beeHeight = 3f;
+    public float spawnDistance = 5f;
 
-    public float stoneHeight = -3f;
-    public float beeHeight = 2f;
-    public float spawnDistance = 12f;
+    public float minSpawnInterval = 1f;
+    public float maxSpawnInterval = 4f;
 
-    private float timer;
+    private float stoneTimer;
+    private float beeTimer;
+
+    private float nextStoneSpawn;
+    private float nextBeeSpawn;
+
+    void Start()
+    {
+        SetNextStoneSpawn();
+        SetNextBeeSpawn();
+    }
 
     void Update()
     {
-        timer += Time.deltaTime;
+        stoneTimer += Time.deltaTime;
+        beeTimer += Time.deltaTime;
 
-        if (timer >= spawnRate)
+        if (stoneTimer >= nextStoneSpawn)
         {
-            SpawnObjects();
-            timer = 0f;
+            Spawn(stonePrefab, stoneHeight);
+            stoneTimer = 0f;
+            SetNextStoneSpawn();
+        }
+
+        if (beeTimer >= nextBeeSpawn)
+        {
+            Spawn(beePrefab, beeHeight);
+            beeTimer = 0f;
+            SetNextBeeSpawn();
         }
     }
 
-    void SpawnObjects()
+    void SetNextStoneSpawn()
+    {
+        nextStoneSpawn = Random.Range(minSpawnInterval, maxSpawnInterval);
+    }
+
+    void SetNextBeeSpawn()
+    {
+        nextBeeSpawn = Random.Range(minSpawnInterval, maxSpawnInterval);
+    }
+
+    void Spawn(GameObject prefab, float height)
     {
         float spawnX = Camera.main.transform.position.x + spawnDistance;
 
-        Vector2 stonePosition = new Vector2(
-            spawnX, stoneHeight
-        );
+        Vector2 position = new Vector2(spawnX, height);
 
-        Vector2 beePosition = new Vector2(
-            spawnX, beeHeight
-        );
-
-        Spawn(stonePrefab, stonePosition);
-        Spawn(beePrefab, beePosition);
-    }
-
-    void Spawn(GameObject prefab, Vector2 position)
-    {
         GameObject obj = Instantiate(
             prefab, position, Quaternion.identity
         );
