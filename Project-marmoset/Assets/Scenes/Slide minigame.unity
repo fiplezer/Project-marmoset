@@ -416,6 +416,7 @@ MonoBehaviour:
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
+  minDistanceBetweenSpawns: 1
 --- !u!4 &445892594
 Transform:
   m_ObjectHideFlags: 0
@@ -482,6 +483,7 @@ MonoBehaviour:
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
+  minDistanceBetweenSpawns: 1
 --- !u!1 &700258102
 GameObject:
   m_ObjectHideFlags: 0
@@ -1028,6 +1030,7 @@ MonoBehaviour:
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
+  minDistanceBetweenSpawns: 1
 --- !u!4 &1361353474
 Transform:
   m_ObjectHideFlags: 0
@@ -1079,6 +1082,7 @@ MonoBehaviour:
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
+  minDistanceBetweenSpawns: 1
 --- !u!4 &1388478220
 Transform:
   m_ObjectHideFlags: 0

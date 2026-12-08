@@ -13,13 +13,13 @@ public class OffScreen : MonoBehaviour
         // Als object geraakt wordt, start de timer om het object te despawnen
         if (other.CompareTag("Object"))
         {
-            StartCoroutine(DestroyTimer());
+            StartCoroutine(DestroyTimer(other));
         }
     }
     // timer om het object te despawnen na 1 seconde
-    IEnumerator DestroyTimer()
+    IEnumerator DestroyTimer(Collider2D other)
     {
         yield return new WaitForSeconds(1);
-        Destroy(this.gameObject);
+        Destroy(other.gameObject);
     }
 }
