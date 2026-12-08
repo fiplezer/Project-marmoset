@@ -833,9 +833,13 @@ MonoBehaviour:
   FruitsAndNuts:
   - {fileID: 8519644107630679508, guid: 735fc1fbe720fcf468803f3e86b1125d, type: 3}
   - {fileID: 1918781965915546906, guid: a2896a4cf8117714f894c0489cdf6911, type: 3}
+  - {fileID: 1065298741775765053, guid: dfaf0a2fbf751e24dafd66ef9b67ab77, type: 3}
+  - {fileID: 6539930717085976413, guid: ed9a5b71e06c1444fbaf96e26b08fc90, type: 3}
   RareFruitsAndNuts:
   - {fileID: 8151435035936743592, guid: f82b9f8ddd9db8d438273ec4ba67d7a7, type: 3}
   - {fileID: 5558349969007299072, guid: d8400b7bea5a7c44f8dd1903f4173ef4, type: 3}
+  - {fileID: 204401426551126343, guid: 298900523a3fd3a4b87afd47fd910b3a, type: 3}
+  - {fileID: 4643474208584761099, guid: 7aa1f6d5a88d4f84aa35525b4913d912, type: 3}
 --- !u!1 &1806084550
 GameObject:
   m_ObjectHideFlags: 0
