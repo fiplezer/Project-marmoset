@@ -840,6 +840,11 @@ MonoBehaviour:
   - {fileID: 5558349969007299072, guid: d8400b7bea5a7c44f8dd1903f4173ef4, type: 3}
   - {fileID: 204401426551126343, guid: 298900523a3fd3a4b87afd47fd910b3a, type: 3}
   - {fileID: 4643474208584761099, guid: 7aa1f6d5a88d4f84aa35525b4913d912, type: 3}
+  RottingFruitAndNuts:
+  - {fileID: 8990655607173259108, guid: d492d4197a32e0148ae391203d22b4b7, type: 3}
+  - {fileID: 543743427336563708, guid: 32f8d082c5f49134ea8d692a58ce9873, type: 3}
+  - {fileID: 4133149166403496127, guid: d3cb318de45884a44bb43fb5bd574fc0, type: 3}
+  - {fileID: 3489210174829260216, guid: efaea53c6133de543ab7e52da70edfd8, type: 3}
 --- !u!1 &1806084550
 GameObject:
   m_ObjectHideFlags: 0

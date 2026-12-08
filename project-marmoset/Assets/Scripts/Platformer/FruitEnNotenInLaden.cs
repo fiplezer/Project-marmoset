@@ -6,11 +6,11 @@ public class FruitEnNotenInLaden : MonoBehaviour
 {
     public GameObject[] FruitsAndNuts;
     public GameObject[] RareFruitsAndNuts;
+    public GameObject[] RottingFruitAndNuts;
 
-    private int rareChance = 1;
     private int chance;
     private bool timerSpawn = false;
-    private float zwaartekracht;
+    private float gravity;
     void Update()
     {   
         //Hier laat ik fruit in spawnen als de timer over is.//
@@ -22,18 +22,23 @@ public class FruitEnNotenInLaden : MonoBehaviour
     // logica voor het laten vallen van het fruit op een willekeurige plek en een willekeurige soort uit de lijst.
     void SpawnRandomFruits()
     {
-        chance = (Random.Range(0, 2));
-        zwaartekracht = Random.Range(0.3f, 1f);
+        chance = (Random.Range(0, 11));
+        gravity = Random.Range(0.3f, 1f);
         timerSpawn = true;
-        if (chance != rareChance)
+        if (chance == 1)
         {
-            GameObject fruit = Instantiate(FruitsAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
-            fruit.GetComponent<Rigidbody2D>().gravityScale = zwaartekracht;
+            GameObject fruit = Instantiate(RottingFruitAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
+            fruit.GetComponent<Rigidbody2D>().gravityScale = gravity;
+        }
+        else if (chance == 2)
+        {
+            GameObject fruit = Instantiate(RareFruitsAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
+            fruit.GetComponent<Rigidbody2D>().gravityScale = gravity;
         }
         else
         {
-            GameObject fruit = Instantiate(RareFruitsAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
-            fruit.GetComponent<Rigidbody2D>().gravityScale = zwaartekracht;
+            GameObject fruit = Instantiate(FruitsAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
+            fruit.GetComponent<Rigidbody2D>().gravityScale = gravity;
         }
         StartCoroutine(RandomSeconds());
     }
