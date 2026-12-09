@@ -164,7 +164,7 @@ public class SpelerController : MonoBehaviour
     {
         if (InteractToggle)
         {
-            if (value.Get<float>() == 1f)
+            if (value.Get<float>() >= 0.5f)
             {
                 var col = Physics2D.OverlapCircleAll(transform.position, interactRange, interactionMask);
 
