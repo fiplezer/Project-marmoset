@@ -149,8 +149,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 6528313492114574325}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7927069
@@ -168,7 +167,7 @@ MonoBehaviour:
   m_NotificationBehavior: 0
   m_MaxPlayerCount: -1
   m_AllowJoining: 1
-  m_JoinBehavior: 1
+  m_JoinBehavior: 0
   m_PlayerJoinedEvent:
     m_PersistentCalls:
       m_Calls: []
@@ -451,7 +450,7 @@ GameObject:
   - component: {fileID: 1212283385}
   - component: {fileID: 1212283386}
   m_Layer: 0
-  m_Name: Beren
+  m_Name: BerenEnVissen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -485,119 +484,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BeerSpawner
   bearPrefab: {fileID: 9049290263195865507, guid: 4263889931abc3d4caaf47e2e18fe0d5, type: 3}
-  maximumBears: 5
+  maximumBeren: 5
   minimumSpeed: 1
   maximumSpeed: 2
+  visPrefabs:
+  - {fileID: 7905424422107310929, guid: 833f9dadc4d4f9e40bb9a8f094175ade, type: 3}
+  - {fileID: -8442411320698344502, guid: 68a3d9e5a5e143944a9cc532f91efe9b, type: 3}
+  maximumVissen: 10
   spawnAreaMin: {x: -5, y: -3.5}
   spawnAreaMax: {x: 5, y: 3.5}
   replacementSpawnDelay: 3
---- !u!4 &1277996497 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1243179467811802323, guid: 7987bc5b8306600479822354ec705160, type: 3}
-  m_PrefabInstance: {fileID: 6528313492114574324}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &6528313492114574324
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 7927068}
-    m_Modifications:
-    - target: {fileID: 564728885231478452, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: groundCheck
-      value: 
-      objectReference: {fileID: 1277996497}
-    - target: {fileID: 564728885231478452, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: interactRange
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 564728885231478452, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: InteractToggle
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 564728885231478452, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: groundLayer.m_Bits
-      value: 64
-      objectReference: {fileID: 0}
-    - target: {fileID: 564728885231478452, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: interactionMask.m_Bits
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1572975854966315999, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -3.94
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.37
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3634893237094383127, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_Layer
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5497951955216589098, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_DefaultActionMap
-      value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 6796074023538681180, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_Name
-      value: Reticle
-      objectReference: {fileID: 0}
-    - target: {fileID: 6796074023538681180, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_Layer
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8415118700084683700, guid: 7987bc5b8306600479822354ec705160, type: 3}
-      propertyPath: m_IsTrigger
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 7987bc5b8306600479822354ec705160, type: 3}
---- !u!4 &6528313492114574325 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3140791969986860426, guid: 7987bc5b8306600479822354ec705160, type: 3}
-  m_PrefabInstance: {fileID: 6528313492114574324}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
