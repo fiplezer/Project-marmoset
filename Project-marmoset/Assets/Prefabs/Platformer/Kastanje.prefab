@@ -13,9 +13,10 @@ GameObject:
   - component: {fileID: 5910724032869457942}
   - component: {fileID: 7336964805580649321}
   - component: {fileID: 5485671360141606987}
+  - component: {fileID: 732762458371973055}
   m_Layer: 0
   m_Name: Kastanje
-  m_TagString: Untagged
+  m_TagString: normaal
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -171,3 +172,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e91a34979d6e5d64aa8c680f82ec0fdd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZelfvernietigingFruitEnNotenScript
+--- !u!114 &732762458371973055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1065298741775765053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2268778f2e3a782419c31b89f55fa450, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NormaalFruitOfNoten
+  thisFruit: {fileID: 0}

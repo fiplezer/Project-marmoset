@@ -13,9 +13,10 @@ GameObject:
   - component: {fileID: 6746369166051385637}
   - component: {fileID: 483898746654931540}
   - component: {fileID: 574941327707651780}
+  - component: {fileID: -2706191981094465700}
   m_Layer: 0
   m_Name: RotteNootje
-  m_TagString: Untagged
+  m_TagString: verot
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -172,6 +173,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e91a34979d6e5d64aa8c680f82ec0fdd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZelfvernietigingFruitEnNotenScript
+--- !u!114 &-2706191981094465700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4133149166403496127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2268778f2e3a782419c31b89f55fa450, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NormaalFruitOfNoten
+  thisFruit: {fileID: 0}
 --- !u!1001 &2210666113032671913
 PrefabInstance:
   m_ObjectHideFlags: 0

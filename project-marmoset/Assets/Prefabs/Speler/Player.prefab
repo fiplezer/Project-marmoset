@@ -182,10 +182,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e41227fb9e63f954abb8ce76cbee5c42, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpelerController
-  MovementToggle: 0
+  MovementToggle: 1
   FreeMovementToggle: 0
   JumpToggle: 1
-  CrouchToggle: 1
+  CrouchToggle: 0
   InteractToggle: 0
   moveSpeed: 5.5
   jumpForce: 10

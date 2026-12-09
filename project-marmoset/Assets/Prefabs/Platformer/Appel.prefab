@@ -13,9 +13,10 @@ GameObject:
   - component: {fileID: 9060108624542802829}
   - component: {fileID: 1151295242357878603}
   - component: {fileID: 1685823032121485602}
+  - component: {fileID: 2712459719689371045}
   m_Layer: 0
   m_Name: Appel
-  m_TagString: Untagged
+  m_TagString: normaal
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -170,3 +171,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e91a34979d6e5d64aa8c680f82ec0fdd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZelfvernietigingFruitEnNotenScript
+--- !u!114 &2712459719689371045
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8519644107630679508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2268778f2e3a782419c31b89f55fa450, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NormaalFruitOfNoten
+  thisFruit: {fileID: 0}

@@ -8,7 +8,7 @@ public class SpelerManager : MonoBehaviour
 {
     public static SpelerManager Instance;
     public int currentPlayers = 0;
-    List<PlayerInput> Players = new List<PlayerInput>();
+    public List<PlayerInput> Players = new List<PlayerInput>();
     int totalPlayers;
 
     private void Start()

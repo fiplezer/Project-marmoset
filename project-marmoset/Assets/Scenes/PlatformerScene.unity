@@ -508,6 +508,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 902710879}
+  - {fileID: 1632781707}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &719227781
@@ -845,6 +846,62 @@ MonoBehaviour:
   - {fileID: 543743427336563708, guid: 32f8d082c5f49134ea8d692a58ce9873, type: 3}
   - {fileID: 4133149166403496127, guid: d3cb318de45884a44bb43fb5bd574fc0, type: 3}
   - {fileID: 3489210174829260216, guid: efaea53c6133de543ab7e52da70edfd8, type: 3}
+--- !u!1 &1632781706
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1632781707}
+  - component: {fileID: 1632781708}
+  m_Layer: 0
+  m_Name: ScoreManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1632781707
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632781706}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 175548146}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1632781708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632781706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ec58e8257058de46ba39d84eff9e168, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreManagerScript
+  player01: {fileID: 0}
+  player02: {fileID: 0}
+  player03: {fileID: 0}
+  player04: {fileID: 0}
+  FruitScorePlayer01: 0
+  FruitScorePlayer02: 0
+  FruitScorePlayer03: 0
+  FruitScorePlayer04: 0
+  GlobaleScorePlayer01: 0
+  GlobaleScorePlayer02: 0
+  GlobaleScorePlayer03: 0
+  GlobaleScorePlayer04: 0
 --- !u!1 &1806084550
 GameObject:
   m_ObjectHideFlags: 0
@@ -959,7 +1016,7 @@ GameObject:
   - component: {fileID: 1917028960}
   - component: {fileID: 1917028961}
   - component: {fileID: 1917028962}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: FloorCollider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
