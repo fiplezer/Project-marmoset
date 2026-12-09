@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 
 interface IInteractable
 {
-    public void Interact();
+    public void Interact(int spelerID);
 }
 
 public class SpelerController : MonoBehaviour
@@ -164,7 +164,7 @@ public class SpelerController : MonoBehaviour
     {
         if (InteractToggle)
         {
-            if (value.Get<float>() == 1f)
+            if (value.Get<float>() >= 0.5f)
             {
                 var col = Physics2D.OverlapCircleAll(transform.position, interactRange, interactionMask);
 
@@ -174,7 +174,7 @@ public class SpelerController : MonoBehaviour
                     {
                         if (c.TryGetComponent(out IInteractable interactable))
                         {
-                            interactable.Interact();
+                            interactable.Interact(GetComponent<PlayerInput>().playerIndex);
                         }
                     }
                 }

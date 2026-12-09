@@ -67,7 +67,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: c79d46e3e17a91e48b0375f630450051, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -136,3 +136,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kaart
   Data: {fileID: 11400000, guid: eac8f65ff54fd604eaed2e709c2cc957, type: 2}
+  IsPooled: 0
+  ID: 0
+  FrontImage: {fileID: 21300000, guid: c79d46e3e17a91e48b0375f630450051, type: 3}
+  BackImage: {fileID: 21300000, guid: b99e68c92ecd9bf45a43d3005e2a4880, type: 3}
+  timesChosen: 0
