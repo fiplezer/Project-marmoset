@@ -22,7 +22,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
     // logica voor het laten vallen van het fruit op een willekeurige plek en een willekeurige soort uit de lijst.
     void SpawnRandomFruits()
     {
-        chance = (Random.Range(0, 11));
+        chance = Random.Range(0, 11);
         gravity = Random.Range(0.3f, 1f);
         timerSpawn = true;
         if (chance == 1)
@@ -30,7 +30,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
             GameObject fruit = Instantiate(RottingFruitAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
             fruit.GetComponent<Rigidbody2D>().gravityScale = gravity;
         }
-        else if (chance == 2)
+        else if (chance == 4)
         {
             GameObject fruit = Instantiate(RareFruitsAndNuts[Random.Range(0, FruitsAndNuts.Length)], new Vector2(Random.Range(-8.8f, 8.8f), 10), Quaternion.identity);
             fruit.GetComponent<Rigidbody2D>().gravityScale = gravity;
@@ -45,7 +45,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
 
     IEnumerator RandomSeconds()
     {
-        yield return new WaitForSeconds(Random.Range(1f, 4f));
+        yield return new WaitForSeconds(Random.Range(.5f, 3f));
         timerSpawn = false;
     }
 }
