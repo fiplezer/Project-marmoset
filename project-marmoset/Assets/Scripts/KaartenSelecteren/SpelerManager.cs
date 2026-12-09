@@ -6,10 +6,25 @@ using UnityEngine.InputSystem;
 
 public class SpelerManager : MonoBehaviour
 {
-    public static SpelerManager Instance;
+    public static SpelerManager Instance { get; private set; }
+
     public int currentPlayers = 0;
     List<PlayerInput> Players = new List<PlayerInput>();
     int totalPlayers;
+
+    private void Awake()
+    {
+        // If there is an instance, and it's not me, delete myself.
+
+        if (Instance != null && Instance != this)
+        {
+            Destroy(this);
+        }
+        else
+        {
+            Instance = this;
+        }
+    }
 
     private void Start()
     {

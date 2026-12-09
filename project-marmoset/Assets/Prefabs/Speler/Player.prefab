@@ -196,7 +196,7 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  interactRange: 1
+  interactRange: 0.2
   interactionMask:
     serializedVersion: 2
     m_Bits: 8
