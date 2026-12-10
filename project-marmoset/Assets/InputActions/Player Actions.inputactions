@@ -104,6 +104,28 @@
                 },
                 {
                     "name": "",
+                    "id": "41e3ecde-42ba-4cd8-9deb-40c1062634fb",
+                    "path": "<Gamepad>/dpad/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "17245b46-ba64-43ad-b5f5-073cee1be970",
+                    "path": "<Gamepad>/rightStick/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "ec34b1cd-2375-49f0-a427-2925baea4863",
                     "path": "<Gamepad>/dpad",
                     "interactions": "",
