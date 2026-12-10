@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6508190279633652720}
   - component: {fileID: 4956833150841422420}
-  - component: {fileID: -1672436630220614839}
   - component: {fileID: 2966196751232482212}
   - component: {fileID: 1374438779134254916}
   - component: {fileID: 7323392059990578198}
@@ -97,22 +96,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!111 &-1672436630220614839
-Animation:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6100293381920241590}
-  m_Enabled: 1
-  serializedVersion: 4
-  m_Animation: {fileID: 0}
-  m_Animations: []
-  m_WrapMode: 0
-  m_PlayAutomatically: 1
-  m_AnimatePhysics: 0
-  m_UpdateMode: 0
-  m_CullingType: 0
 --- !u!61 &2966196751232482212
 BoxCollider2D:
   m_ObjectHideFlags: 0
