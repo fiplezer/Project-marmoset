@@ -15,4 +15,5 @@ MonoBehaviour:
   CardID: 0
   CardName: Platformer
   CardIMG: {fileID: 0}
-  SceneLink: Assets/Scenes/SpelerController.unity
+  SceneLink: Assets/Scenes/KaartenSelecteren.unity
+  Points: 0

@@ -135,11 +135,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 36a1b06b2340f344dbafae46743bd6e3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kaart
-  Data: {fileID: 11400000, guid: dba65fc7fc31e7345bb916e4ec2f3c1f, type: 2}
+  Data: {fileID: 11400000, guid: b6876696ff327b34eaf23d7ec0dcbef0, type: 2}
   IsPooled: 0
   ID: 0
   FrontImage: {fileID: 21300000, guid: 310cf49c454d7a74981fb3bb0f41603b, type: 3}
-  BackImage: {fileID: 21300000, guid: b99e68c92ecd9bf45a43d3005e2a4880, type: 3}
+  BackImage: {fileID: 21300000, guid: a1e3100857940264881caed3a3dff050, type: 3}
   timesChosen: 0
   PuntenKaart: 1
   Points: 10

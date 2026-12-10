@@ -139,7 +139,7 @@ MonoBehaviour:
   IsPooled: 0
   ID: 0
   FrontImage: {fileID: 21300000, guid: 260cea4fbfb490a47aeb544355139a97, type: 3}
-  BackImage: {fileID: 21300000, guid: b99e68c92ecd9bf45a43d3005e2a4880, type: 3}
+  BackImage: {fileID: 21300000, guid: a1e3100857940264881caed3a3dff050, type: 3}
   timesChosen: 0
   PuntenKaart: 0
   Points: 0
