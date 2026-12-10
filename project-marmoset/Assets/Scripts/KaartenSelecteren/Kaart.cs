@@ -39,9 +39,6 @@ public class Kaart : MonoBehaviour, IInteractable
                 kaarten[i] = transform.parent.GetChild(i).gameObject;
             }
 
-            //change card sprite to backside, add card to pool
-
-            //get cards from parent that arent this one
             foreach (GameObject kaart in kaarten)
             {
                 if (kaart != this.gameObject)
@@ -54,18 +51,9 @@ public class Kaart : MonoBehaviour, IInteractable
         }
         else if (IsPooled)
         {
-            //spelers mogen een kaart kiezen, ze mogen dezelfde kaart kiezen als iemand anders
-            //check welke kaarten gekozen zijn, als het een punten kaart is, geef punten, ga dan door
-            //als het een minigame kaart is, check welke kaart het vaakste gekozen is, laad die minigame
-            //als er meerdere minigame kaarten hetzelfde aantal keuzes hebben, kies een random
-
-            //selected card is saved to selectiesysteem
-
-            transform.parent.parent.GetComponent<KaartKeuze>().PoolSelected(this.gameObject);
+            //selected card is saved to KaartKeuze
+            transform.parent.parent.GetComponent<KaartKeuze>().PoolSelected(this.gameObject, spelerID);
             SpelerManager.Instance.Players[spelerID].GetComponent<SpelerController>().InteractToggle = false;
-
-
-
 
             Debug.Log($"Interactor:  {spelerID}");
         }
@@ -97,8 +85,10 @@ public class Kaart : MonoBehaviour, IInteractable
         SceneManager.LoadScene(Data.SceneLink);
     }
 
-    public void GiveOrTakePoints()
+    public void GiveOrTakePoints(int spelerID)
     {
-
+        //do point stuff
+        Debug.Log($"Point Stuff! {Points}");
+        Debug.Log($"Do points stuff to {spelerID}");
     }
 }
