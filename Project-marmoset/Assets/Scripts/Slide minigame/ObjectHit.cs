@@ -10,6 +10,13 @@ public class ObjectHit : MonoBehaviour
         {
             other.transform.position += new Vector3(-1f, 0f, 0f);
             this.GetComponent<Collider2D>().enabled = false;
+            StartCoroutine(DestroyAfterHit());
         }
+    }
+
+    IEnumerator DestroyAfterHit()
+    {
+        yield return new WaitForSeconds(2);
+        Destroy(this.gameObject);
     }
 }

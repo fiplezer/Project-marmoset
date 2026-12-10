@@ -188,7 +188,7 @@ MonoBehaviour:
   CrouchToggle: 1
   InteractToggle: 0
   moveSpeed: 5.5
-  jumpForce: 10
+  jumpForce: 7
   coyoteTime: 0.1
   jumpBufferTime: 0.1
   groundCheck: {fileID: 8842643443132833784}

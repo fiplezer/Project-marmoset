@@ -4,39 +4,69 @@ public class Parallax : MonoBehaviour
 {
     public float speed = 0.2f;
 
-    private Transform[] clouds;
-    private float width;
+    private SpriteRenderer[] clouds;
+    private Camera mainCamera;
 
     void Start()
     {
-        GameObject[] cloudObjects = GameObject.FindGameObjectsWithTag("Cloud");
+        GameObject[] cloudObjects =
+            GameObject.FindGameObjectsWithTag("Cloud");
 
-        if (cloudObjects.Length < 2)
-        {
-            Debug.LogError("You need at least 2 cloud objects!");
-            enabled = false;
-            return;
-        }
-
-        clouds = new Transform[cloudObjects.Length];
+        clouds = new SpriteRenderer[cloudObjects.Length];
+        mainCamera = Camera.main;
 
         for (int i = 0; i < cloudObjects.Length; i++)
         {
-            clouds[i] = cloudObjects[i].transform;
+            clouds[i] = cloudObjects[i].GetComponent<SpriteRenderer>();
         }
 
-        width = cloudObjects[0].GetComponent<SpriteRenderer>().bounds.size.x;
+        if (clouds.Length < 2 || mainCamera == null)
+        {
+            Debug.LogError("Check your clouds and Main Camera!");
+            enabled = false;
+        }
     }
 
     void Update()
     {
-        foreach (Transform cloud in clouds)
-        {
-            cloud.position += Vector3.left * speed * Time.deltaTime;
+        float cameraLeft = mainCamera.ViewportToWorldPoint(
+            new Vector3(0, 0.5f, -mainCamera.transform.position.z)
+        ).x;
 
-            if (cloud.position.x < -width)
+        foreach (SpriteRenderer cloud in clouds)
+        {
+            cloud.transform.position +=
+                Vector3.left * speed * Time.deltaTime;
+
+            if (cloud.bounds.max.x < cameraLeft)
             {
-                cloud.position += Vector3.right * width * clouds.Length;
+                SpriteRenderer partner = null;
+                float closestY = float.MaxValue;
+
+                foreach (SpriteRenderer other in clouds)
+                {
+                    if (other == cloud) continue;
+
+                    float difference = Mathf.Abs(
+                        cloud.transform.position.y -
+                        other.transform.position.y
+                    );
+
+                    if (difference < closestY)
+                    {
+                        closestY = difference;
+                        partner = other;
+                    }
+                }
+
+                if (partner != null)
+                {
+                    float distance =
+                        partner.bounds.max.x - cloud.bounds.min.x;
+
+                    cloud.transform.position +=
+                        Vector3.right * distance;
+                }
             }
         }
     }

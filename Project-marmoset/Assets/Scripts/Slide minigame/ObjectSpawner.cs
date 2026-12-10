@@ -2,8 +2,10 @@ using UnityEngine;
 
 public class ObjectSpawner : MonoBehaviour
 {
+    [Header("Prefabs")]
     public GameObject stonePrefab;
     public GameObject beePrefab;
+    [Header("Spawn Settings")]
     public float stoneHeight = 1f;
     public float beeHeight = 3f;
     public float spawnDistance = 5f;
@@ -16,12 +18,14 @@ public class ObjectSpawner : MonoBehaviour
     private float nextBeeSpawn;
     private float spawnCooldown;
 
+    // start het spawnen van de objecten.
     void Start()
     {
         SetNextStoneSpawn();
         SetNextBeeSpawn();
     }
 
+    // spawn de objecten op basis van timers en willekeurige intervals.
     void Update()
     {
         stoneTimer += Time.deltaTime;

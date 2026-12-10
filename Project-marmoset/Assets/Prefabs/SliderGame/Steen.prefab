@@ -13,7 +13,8 @@ GameObject:
   - component: {fileID: 6548975920992382468}
   - component: {fileID: 2711050203765738362}
   - component: {fileID: -3983109587284986456}
-  m_Layer: 0
+  - component: {fileID: -6941673847759628020}
+  m_Layer: 3
   m_Name: Steen
   m_TagString: Object
   m_Icon: {fileID: 0}
@@ -82,7 +83,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 000f97fbf77680342bd49e2fd2865cf6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -152,11 +153,11 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.12992483}
+  m_Offset: {x: 0, y: -0.10221274}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -166,7 +167,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.74015033}
+  m_Size: {x: 1, y: 0.6108271}
   m_EdgeRadius: 0
 --- !u!114 &-3983109587284986456
 MonoBehaviour:
@@ -182,3 +183,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectMovement
   startingSpeed: 5
   speedIncrease: 0.2
+--- !u!114 &-6941673847759628020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5397243855268996126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5302c3ce2250bb24f8fd528c2adc3c04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectHit
