@@ -267,6 +267,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Vis02_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 423c15263b447964dbea9692535277e8
+      internalID: 1479293307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -290,6 +312,7 @@ TextureImporter:
       Vis02_4: 2490088726497245187
       Vis02_5: 390769399
       Vis02_6: -2096503720
+      Vis02_7: 1479293307
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

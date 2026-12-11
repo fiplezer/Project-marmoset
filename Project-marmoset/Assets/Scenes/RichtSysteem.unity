@@ -145,12 +145,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7927067}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 13211544}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7927069
 MonoBehaviour:
@@ -210,6 +210,40 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpelerManager
   currentPlayers: 0
+--- !u!1 &13211543
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 13211544}
+  m_Layer: 0
+  m_Name: Spawners
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &13211544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13211543}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7927068}
+  - {fileID: 1212283385}
+  - {fileID: 1659791143}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &919865438
 GameObject:
   m_ObjectHideFlags: 0
@@ -221,7 +255,7 @@ GameObject:
   - component: {fileID: 919865440}
   - component: {fileID: 919865439}
   m_Layer: 0
-  m_Name: VijverAchtergrond_0
+  m_Name: Achtergrond
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -464,12 +498,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1212283384}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.21491, y: -0.84129, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.21491, y: -0.84129, z: 10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 13211544}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1212283386
 MonoBehaviour:
@@ -490,15 +524,73 @@ MonoBehaviour:
   visPrefabs:
   - {fileID: 7905424422107310929, guid: 833f9dadc4d4f9e40bb9a8f094175ade, type: 3}
   - {fileID: -8442411320698344502, guid: 68a3d9e5a5e143944a9cc532f91efe9b, type: 3}
+  - {fileID: -3341985527116691051, guid: f59eb9e4f0288e443873cfb4b57b2607, type: 3}
+  - {fileID: 5333587258287247398, guid: 3077867c54ba21f4a8c7942c1ab8ccd5, type: 3}
   maximumVissen: 10
   spawnAreaMin: {x: -5, y: -3.5}
   spawnAreaMax: {x: 5, y: 3.5}
   replacementSpawnDelay: 3
+  minimumSpawnDistance: 0.5
+  spawnPositionAttempts: 30
+  spawnBlockingLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!1 &1659791141
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1659791143}
+  - component: {fileID: 1659791142}
+  m_Layer: 0
+  m_Name: BubbelSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1659791142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1659791141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29fcaba9c9c5164458fe6b7228ad88fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BubbelSpawner
+  bubbelPrefab: {fileID: 3712901625847650210, guid: 7a7856c1fabb3964b85212dfab78e7db, type: 3}
+  bubbelSprites:
+  - {fileID: 21300000, guid: b9e4aa5b66f179b46b6996e4e0362971, type: 3}
+  - {fileID: 21300000, guid: 6749735aca20f9d4f98de9b662341116, type: 3}
+  - {fileID: 21300000, guid: 546445cdcb4076040a9bf5f0df8c1f43, type: 3}
+  aantalBubbels: 9
+  areaSize: {x: 14.5, y: 6.8}
+  areaOffset: {x: 0, y: 0.25}
+--- !u!4 &1659791143
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1659791141}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.09496, y: -0.38448, z: 10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 13211544}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1092600847}
-  - {fileID: 7927068}
-  - {fileID: 1212283385}
+  - {fileID: 13211544}
   - {fileID: 919865440}
