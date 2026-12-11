@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class FruitEnNotenInLaden : MonoBehaviour
 {
+    [Header("Fruit & Noten lijsten")]
     public GameObject[] FruitsAndNuts;
     public GameObject[] RareFruitsAndNuts;
     public GameObject[] RottingFruitAndNuts;
@@ -19,7 +20,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
             SpawnRandomFruits();
         }
     }
-    // logica voor het laten vallen van het fruit op een willekeurige plek en een willekeurige soort uit de lijst.
+    // logica voor het laten vallen van het fruit op een willekeurige plek en een willekeurige soort uit de lijst.//
     void SpawnRandomFruits()
     {
         chance = Random.Range(0, 11);
@@ -43,6 +44,7 @@ public class FruitEnNotenInLaden : MonoBehaviour
         StartCoroutine(RandomSeconds());
     }
 
+    // De timer voor het random in laten spawnen van het fruit.//
     IEnumerator RandomSeconds()
     {
         yield return new WaitForSeconds(Random.Range(.5f, 3f));
