@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6508190279633652720}
   - component: {fileID: 4956833150841422420}
+  - component: {fileID: 8882705825597464092}
   - component: {fileID: 2966196751232482212}
   - component: {fileID: 1374438779134254916}
   - component: {fileID: 7323392059990578198}
@@ -96,6 +97,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &8882705825597464092
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6100293381920241590}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8ca17439c7095e0459611889e09aa526, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!61 &2966196751232482212
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -130,7 +153,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.14003265}
+  m_Offset: {x: 0.007260017, y: 0.003911093}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -140,7 +163,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.7199347}
+  m_Size: {x: 0.2885378, y: 0.22263712}
   m_EdgeRadius: 0
 --- !u!50 &1374438779134254916
 Rigidbody2D:
