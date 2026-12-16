@@ -15,4 +15,5 @@ MonoBehaviour:
   CardID: 1
   CardName: Race
   CardIMG: {fileID: 0}
-  SceneLink: 
+  SceneLink: Assets/Scenes/KaartenSelecteren.unity
+  Points: 0
