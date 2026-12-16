@@ -9,6 +9,7 @@ TagManager:
   - Grass
   - Berg
   - Boom
+  - Beetle
   layers:
   - Default
   - TransparentFX

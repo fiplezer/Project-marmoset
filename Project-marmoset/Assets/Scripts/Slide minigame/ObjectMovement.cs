@@ -1,4 +1,6 @@
+
 using UnityEngine;
+using System.Collections;
 
 public class ObjectMovement : MonoBehaviour
 {
@@ -6,13 +8,55 @@ public class ObjectMovement : MonoBehaviour
     public float startingSpeed = 5f;
     public float speedIncrease = 0.2f;
 
-    private float currentSpeed;
+    [Header("Flying Settings")]
+    public float moveHeight = 1f;
+    public float moveDuration = 1f;
 
-    /// versnelt het object hoe langer het spel gespeeld word.
+    private float currentSpeed;
+    private float verticalOffset;
+    private bool isFlying;
+    private float previousOffset;
+
     void Update()
     {
-        currentSpeed = startingSpeed + (Time.timeSinceLevelLoad * speedIncrease);
+        currentSpeed = startingSpeed +
+            (Time.timeSinceLevelLoad * speedIncrease);
 
-        transform.Translate(Vector2.left * currentSpeed * Time.deltaTime);
+        // Normal forward movement
+        transform.Translate(
+            Vector2.left * currentSpeed * Time.deltaTime
+        );
+
+        // Apply upward movement independently
+        if (isFlying)
+        {
+            flyTimer += Time.deltaTime;
+
+            float t = Mathf.Clamp01(flyTimer / moveDuration);
+
+            verticalOffset = Mathf.SmoothStep(
+                0f, moveHeight, t
+            );
+
+            if (t >= 0.7f)
+                isFlying = false;
+        }
+
+        transform.Translate(Vector3.up * (verticalOffset - previousOffset));
+        previousOffset = verticalOffset;
+    }
+
+    private float startY;
+    private float flyTimer;
+
+    public void StartFlying()
+    {
+        if (isFlying || verticalOffset >= moveHeight)
+            return;
+
+        startY = transform.position.y;
+        flyTimer = 0f;
+        isFlying = true;
+        previousOffset = 0f;
     }
 }

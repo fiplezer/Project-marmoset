@@ -46,8 +46,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
   stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
   beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  beetlePrefab: {fileID: 3278691963601807426, guid: 6915713115e12e44eb2db97c76965de8, type: 3}
   stoneHeight: -4.5
   beeHeight: -3.8
+  beetleHeight: -4.5
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
@@ -98,8 +100,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
   stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
   beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  beetlePrefab: {fileID: 3278691963601807426, guid: 6915713115e12e44eb2db97c76965de8, type: 3}
   stoneHeight: 3.3
   beeHeight: 4.1
+  beetleHeight: 3.3
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
@@ -150,8 +154,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
   stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
   beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  beetlePrefab: {fileID: 3278691963601807426, guid: 6915713115e12e44eb2db97c76965de8, type: 3}
   stoneHeight: -2
   beeHeight: -1.3
+  beetleHeight: -2
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5
@@ -237,8 +243,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectSpawner
   stonePrefab: {fileID: 5397243855268996126, guid: 2351f4964dcdb2d47967cb45187943b6, type: 3}
   beePrefab: {fileID: 6100293381920241590, guid: 86c7f891364936148963462300349269, type: 3}
+  beetlePrefab: {fileID: 3278691963601807426, guid: 6915713115e12e44eb2db97c76965de8, type: 3}
   stoneHeight: 0.75
   beeHeight: 1.75
+  beetleHeight: 0.75
   spawnDistance: 12
   minSpawnInterval: 3
   maxSpawnInterval: 5

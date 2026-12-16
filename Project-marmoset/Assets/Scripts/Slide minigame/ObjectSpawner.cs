@@ -35,6 +35,7 @@ public class ObjectSpawner : MonoBehaviour
     {
         stoneTimer += Time.deltaTime;
         beeTimer += Time.deltaTime;
+        beetleTimer += Time.deltaTime;
 
         spawnCooldown -= Time.deltaTime;
 
@@ -45,9 +46,9 @@ public class ObjectSpawner : MonoBehaviour
                 beetleTimer >= nextBeetleSpawn)
             {
                 float randomValue = Random.value;
-                if (randomValue > 0.66f)
+                if (randomValue > 0.33f)
                     SpawnStone();
-                else if (randomValue > 0.33f)
+                else if (randomValue > 0.66f)
                     SpawnBee();
                 else
                     SpawnBeetle();
@@ -84,8 +85,8 @@ public class ObjectSpawner : MonoBehaviour
         beetleTimer = 0f;
         SetNextBeetleSpawn();
 
-        stoneTimer = 0f;
-        SetNextStoneSpawn();
+        beetleTimer = 0f;
+        SetNextBeetleSpawn();
 
         spawnCooldown = minDistanceBetweenSpawns;
     }
