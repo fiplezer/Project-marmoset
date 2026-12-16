@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: Bear
   m_EditorClassIdentifier: Assembly-CSharp::SpelerData
   Icon: {fileID: 21300000, guid: e47b416858fa936428fee417105e9f8d, type: 3}
+  Color: {r: 0.4792453, g: 0.16852583, b: 0, a: 0}
   ID: 0

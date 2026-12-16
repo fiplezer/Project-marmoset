@@ -38,7 +38,7 @@ public class KaartKeuze : MonoBehaviour
     private IEnumerator waitForSeconds()
     {
         //wait for players to join
-        yield return new WaitForSeconds(10f);
+        yield return new WaitForSeconds(3f);
         FillHands();
     }
 

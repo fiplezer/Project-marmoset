@@ -1614,6 +1614,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SpelerManager
       objectReference: {fileID: 0}
+    - target: {fileID: 6282622462634632185, guid: de667d8837bcee54899af62a78920b19, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

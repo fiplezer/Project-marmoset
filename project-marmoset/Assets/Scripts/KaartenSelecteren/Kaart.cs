@@ -82,6 +82,8 @@ public class Kaart : MonoBehaviour, IInteractable
 
         //Laad Scene
         Debug.Log($"Loading Scene: {Data.SceneLink}");
+
+        //Onthoud om wanneer je terug gaat naar kaartselectie scene om de interact toggle weer aan te doen
         SceneManager.LoadScene(Data.SceneLink);
     }
 
