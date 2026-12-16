@@ -5,17 +5,21 @@ public class ObjectSpawner : MonoBehaviour
     [Header("Prefabs")]
     public GameObject stonePrefab;
     public GameObject beePrefab;
+    public GameObject beetlePrefab;
     [Header("Spawn Settings")]
     public float stoneHeight = 1f;
     public float beeHeight = 3f;
+    public float beetleHeight = 1f;
     public float spawnDistance = 5f;
     public float minSpawnInterval = 1f;
     public float maxSpawnInterval = 4f;
     public float minDistanceBetweenSpawns = 2f;
     private float stoneTimer;
+    private float beetleTimer;
     private float beeTimer;
     private float nextStoneSpawn;
     private float nextBeeSpawn;
+    private float nextBeetleSpawn;
     private float spawnCooldown;
 
     // start het spawnen van de objecten.
@@ -23,6 +27,7 @@ public class ObjectSpawner : MonoBehaviour
     {
         SetNextStoneSpawn();
         SetNextBeeSpawn();
+        SetNextBeetleSpawn();
     }
 
     // spawn de objecten op basis van timers en willekeurige intervals.
@@ -36,12 +41,16 @@ public class ObjectSpawner : MonoBehaviour
         if (spawnCooldown <= 0f)
         {
             if (stoneTimer >= nextStoneSpawn &&
-                beeTimer >= nextBeeSpawn)
+                beeTimer >= nextBeeSpawn &&
+                beetleTimer >= nextBeetleSpawn)
             {
-                if (Random.value > 0.5f)
+                float randomValue = Random.value;
+                if (randomValue > 0.66f)
                     SpawnStone();
-                else
+                else if (randomValue > 0.33f)
                     SpawnBee();
+                else
+                    SpawnBeetle();
             }
             else if (stoneTimer >= nextStoneSpawn)
             {
@@ -51,12 +60,29 @@ public class ObjectSpawner : MonoBehaviour
             {
                 SpawnBee();
             }
+            else if (beetleTimer >= nextBeetleSpawn)
+            {
+                SpawnBeetle();
+            }
         }
     }
 
     void SpawnStone()
     {
         Spawn(stonePrefab, stoneHeight);
+
+        stoneTimer = 0f;
+        SetNextStoneSpawn();
+
+        spawnCooldown = minDistanceBetweenSpawns;
+    }
+
+    void SpawnBeetle()
+    {
+        Spawn(beetlePrefab, beetleHeight);
+
+        beetleTimer = 0f;
+        SetNextBeetleSpawn();
 
         stoneTimer = 0f;
         SetNextStoneSpawn();
@@ -77,6 +103,11 @@ public class ObjectSpawner : MonoBehaviour
     void SetNextStoneSpawn()
     {
         nextStoneSpawn = Random.Range(minSpawnInterval, maxSpawnInterval);
+    }
+
+    void SetNextBeetleSpawn()
+    {
+        nextBeetleSpawn = Random.Range(minSpawnInterval, maxSpawnInterval);
     }
 
     void SetNextBeeSpawn()
