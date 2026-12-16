@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 
 interface IInteractable
 {
-    public void Interact();
+    public void Interact(int spelerID);
 }
 
 public class SpelerController : MonoBehaviour
@@ -174,7 +174,7 @@ public class SpelerController : MonoBehaviour
                     {
                         if (c.TryGetComponent(out IInteractable interactable))
                         {
-                            interactable.Interact();
+                            interactable.Interact(GetComponent<PlayerInput>().playerIndex);
                         }
                     }
                 }
