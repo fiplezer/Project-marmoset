@@ -3,7 +3,11 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Object
+  - normaal
+  - rare
+  - verot
   layers:
   - Default
   - TransparentFX
