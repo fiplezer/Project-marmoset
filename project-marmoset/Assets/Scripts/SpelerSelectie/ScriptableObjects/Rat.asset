@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Rat
   m_EditorClassIdentifier: Assembly-CSharp::SpelerData
   Icon: {fileID: 21300000, guid: d43e347bbec99764baea74729220cc1a, type: 3}
-  Color: {r: 1, g: 0.5610321, b: 0, a: 0}
+  Finger: {fileID: 21300000, guid: 85ab560537ef3474993217ec11becd46, type: 3}
+  Color: {r: 1, g: 0.37208214, b: 0, a: 1}
   ID: 3

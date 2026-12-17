@@ -56,6 +56,8 @@ public class SpelerController : MonoBehaviour
 
     [Header("Coroutine")]
     private Coroutine unCrouch;
+    [HideInInspector] public SpelerData spelerData;
+
 
     private void Awake()
     {

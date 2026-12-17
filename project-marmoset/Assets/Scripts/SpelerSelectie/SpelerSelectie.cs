@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using System.Collections.Generic;
 
 public class SpelerSelectie : MonoBehaviour, IInteractable
 {
@@ -10,25 +11,25 @@ public class SpelerSelectie : MonoBehaviour, IInteractable
 
     public void Interact(int spelerID)
     {
+        List<PlayerInput> PlayerList = new List<PlayerInput>();
+        PlayerList = SpelerManager.Instance.Players;
+
         //set player sprite to icon
-        for (int i = 0; i < SpelerManager.Instance.Players.Count; i++)
+        for (int i = 0; i < PlayerList.Count; i++)
         {
-            for (int j = 0; j < SpelerManager.Instance.Players.Count; j++)
+            for (int j = 0; j < PlayerList.Count; j++)
             {
-                if (SpelerManager.Instance.Players[i].playerIndex == spelerID && SpelerManager.Instance.Players[j].playerIndex != spelerID) //check everyother player besides the interactor
+                if (PlayerList[i].playerIndex == spelerID && PlayerList[j].playerIndex != spelerID) //check everyother player besides the interactor
                 {
-                    Debug.Log(SpelerManager.Instance.Players[j].playerIndex);
-                    Debug.Log(spelerID);
-                    Debug.Log(SpelerManager.Instance.Players[j].GetComponent<SpriteRenderer>().sprite);
-                    Debug.Log(SpelerData.Icon);
-                    if (SpelerManager.Instance.Players[j].GetComponent<SpriteRenderer>().sprite != SpelerData.Icon)
+                    if (PlayerList[j].GetComponent<SpriteRenderer>().sprite != SpelerData.Icon)
                     {
-                        SpelerManager.Instance.Players[i].GetComponent<SpriteRenderer>().sprite = SpelerData.Icon;
+                        PlayerList[i].GetComponent<SpelerController>().spelerData = SpelerData;
+                        PlayerList[i].GetComponent<SpriteRenderer>().sprite = SpelerData.Finger;
 
                         //check if all players have an icon, if true, go to card select scene
-                        for (int k = 0; k < SpelerManager.Instance.Players.Count; k++)
+                        for (int k = 0; k < PlayerList.Count; k++)
                         {
-                            if (SpelerManager.Instance.Players[k].GetComponent<SpriteRenderer>().sprite == DefaultIcon)
+                            if (PlayerList[k].GetComponent<SpriteRenderer>().sprite == DefaultIcon)
                             {
                                 return;
                             }

@@ -13,7 +13,6 @@ public class Kaart : MonoBehaviour, IInteractable
     public Sprite BackImage;
     public int timesChosen = 0;
     public bool PuntenKaart;
-    public int Points;
 
     private Image cardImage;
 
@@ -90,8 +89,7 @@ public class Kaart : MonoBehaviour, IInteractable
     public void GiveOrTakePoints(int spelerID)
     {
         //do point dingen
-        Points = Data.Points;
-        Debug.Log($"Point Stuff! {Points}");
-        Debug.Log($"Do points stuff to {spelerID}");
+        SpelerManager.Instance.GiveOrTakePoints(Data.Points, spelerID);
+        SpelerManager.Instance.AddToTotalPoints();
     }
 }
