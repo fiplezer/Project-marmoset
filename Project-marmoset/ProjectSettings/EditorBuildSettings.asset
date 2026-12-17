@@ -14,5 +14,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SpelerController.unity
     guid: 453b9d734e756b54e9b10b54cbcbddd8
+  - enabled: 1
+    path: Assets/Scenes/TijdellijkUitbuildScene.unity
+    guid: d23991174ffb34b409c0f570f3730619
+  - enabled: 1
+    path: Assets/Scenes/PlatformerScene.unity
+    guid: 2c564e54019a9f644bf60e8e3a097e82
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
