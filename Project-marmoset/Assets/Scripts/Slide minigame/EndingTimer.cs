@@ -8,6 +8,8 @@ public class AutoPause : MonoBehaviour
         StartCoroutine(PauseAfterTime());
     }
 
+
+
     IEnumerator PauseAfterTime()
     {
         yield return new WaitForSeconds(180f);
