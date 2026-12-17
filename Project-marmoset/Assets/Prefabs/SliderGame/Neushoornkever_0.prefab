@@ -204,8 +204,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 730ac5ab83db2e04e94de11bcfd938cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectMovement
-  startingSpeed: 5
-  speedIncrease: 0.2
+  startingSpeed: 3
+  speedIncrease: 0.1
+  moveHeight: 1
+  moveDuration: 1
 --- !u!114 &-7926910767571762746
 MonoBehaviour:
   m_ObjectHideFlags: 0

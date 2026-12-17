@@ -13,7 +13,7 @@ public class OffScreen : MonoBehaviour
             other.gameObject.GetComponent<SpelerController>().CrouchToggle = false;
         }
         // Als object geraakt wordt, start de timer om het object te despawnen
-        if (other.CompareTag("Object"))
+        if (other)
         {
             StartCoroutine(DestroyTimer(other));
         }
